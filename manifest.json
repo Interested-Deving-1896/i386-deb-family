@@ -44,24 +44,24 @@
       "upstream_kernel": "https://git.devuan.org/devuan/linux",
       "upstream_cd": "https://git.devuan.org/devuan-packages/debian-cd",
       "releases": {
-        "daedalus": {
-          "role": "stable",
-          "devuan_version": "5",
-          "debian_base": "bookworm",
-          "repos": {
-            "linux": "https://github.com/Interested-Deving-1896/devuan-linux-i386-daedalus",
-            "cd":    "https://github.com/Interested-Deving-1896/devuan-cd-i386-daedalus",
-            "mono":  "https://github.com/Interested-Deving-1896/devuan-daedalus-i386"
-          }
-        },
         "excalibur": {
-          "role": "testing",
+          "role": "stable",
           "devuan_version": "6",
           "debian_base": "trixie",
           "repos": {
             "linux": "https://github.com/Interested-Deving-1896/devuan-linux-i386-excalibur",
             "cd":    "https://github.com/Interested-Deving-1896/devuan-cd-i386-excalibur",
             "mono":  "https://github.com/Interested-Deving-1896/devuan-excalibur-i386"
+          }
+        },
+        "forky": {
+          "role": "testing",
+          "debian_base": "forky",
+          "note": "Placeholder — Devuan has not yet named their Forky-based release; using Debian name until official announcement",
+          "repos": {
+            "linux": "https://github.com/Interested-Deving-1896/devuan-linux-i386-forky",
+            "cd":    "https://github.com/Interested-Deving-1896/devuan-cd-i386-forky",
+            "mono":  "https://github.com/Interested-Deving-1896/devuan-forky-i386"
           }
         },
         "ceres": {
@@ -75,9 +75,9 @@
         }
       },
       "family_repos": {
-        "linux":  "https://github.com/Interested-Deving-1896/devuan-linux-i386-daedalus-excalibur-ceres",
-        "cd":     "https://github.com/Interested-Deving-1896/devuan-cd-i386-daedalus-excalibur-ceres",
-        "full":   "https://github.com/Interested-Deving-1896/devuan-i386-daedalus-excalibur-ceres"
+        "linux":  "https://github.com/Interested-Deving-1896/devuan-linux-i386-excalibur-forky-ceres",
+        "cd":     "https://github.com/Interested-Deving-1896/devuan-cd-i386-excalibur-forky-ceres",
+        "full":   "https://github.com/Interested-Deving-1896/devuan-i386-excalibur-forky-ceres"
       }
     },
     "ubuntu": {

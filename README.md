@@ -15,8 +15,8 @@ All three distros share the same kernel lineage (Debian's `linux` source package
 | `debian/trixie` | Debian | Trixie 13 | stable |
 | `debian/forky` | Debian | Forky 14 | testing |
 | `debian/sid` | Debian | Sid | unstable |
-| `devuan/daedalus` | Devuan | Daedalus 5 | stable (Bookworm base) |
-| `devuan/excalibur` | Devuan | Excalibur 6 | testing (Trixie base) |
+| `devuan/excalibur` | Devuan | Excalibur 6 | stable (Trixie base) |
+| `devuan/forky` | Devuan | Forky* | testing (Forky base) |
 | `devuan/ceres` | Devuan | Ceres | unstable (Sid base) |
 | `ubuntu/resolute` | Ubuntu | Resolute 26.04 LTS | stable |
 | `ubuntu/stonking` | Ubuntu | Stonking 26.10 | development |
@@ -32,9 +32,11 @@ See [`manifest.json`](./manifest.json) for the full index of all individual and 
 - Full family: [debian-i386-trixie-forky-sid](https://github.com/Interested-Deving-1896/debian-i386-trixie-forky-sid)
 
 ### Devuan
-- Kernel family: [devuan-linux-i386-daedalus-excalibur-ceres](https://github.com/Interested-Deving-1896/devuan-linux-i386-daedalus-excalibur-ceres)
-- CD family: [devuan-cd-i386-daedalus-excalibur-ceres](https://github.com/Interested-Deving-1896/devuan-cd-i386-daedalus-excalibur-ceres)
-- Full family: [devuan-i386-daedalus-excalibur-ceres](https://github.com/Interested-Deving-1896/devuan-i386-daedalus-excalibur-ceres)
+- Kernel family: [devuan-linux-i386-excalibur-forky-ceres](https://github.com/Interested-Deving-1896/devuan-linux-i386-excalibur-forky-ceres)
+- CD family: [devuan-cd-i386-excalibur-forky-ceres](https://github.com/Interested-Deving-1896/devuan-cd-i386-excalibur-forky-ceres)
+- Full family: [devuan-i386-excalibur-forky-ceres](https://github.com/Interested-Deving-1896/devuan-i386-excalibur-forky-ceres)
+
+> \* `forky` is a placeholder — Devuan has not yet named their Forky-based release. Will be renamed when the official name is announced.
 
 ### Ubuntu
 - Kernel family: [ubuntu-linux-i386-resolute-stonking-devel](https://github.com/Interested-Deving-1896/ubuntu-linux-i386-resolute-stonking-devel)
