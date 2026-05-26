@@ -1,0 +1,127 @@
+{
+  "name": "i386-deb-family",
+  "description": "Debian-family i386 umbrella — Debian, Devuan, and Ubuntu i386 kernel & CD image ports",
+  "architecture": "i386",
+  "distros": {
+    "debian": {
+      "upstream_kernel": "https://salsa.debian.org/kernel-team/linux",
+      "upstream_cd": "https://salsa.debian.org/images-team/debian-cd",
+      "releases": {
+        "trixie": {
+          "role": "stable",
+          "debian_version": "13",
+          "repos": {
+            "linux": "https://github.com/Interested-Deving-1896/debian-linux-i386-trixie-forky-sid",
+            "cd":    "https://github.com/Interested-Deving-1896/debian-cd-i386-trixie-forky-sid",
+            "mono":  "https://github.com/Interested-Deving-1896/debian-trixie-i386"
+          }
+        },
+        "forky": {
+          "role": "testing",
+          "debian_version": "14",
+          "repos": {
+            "linux": "https://github.com/Interested-Deving-1896/debian-linux-i386-trixie-forky-sid",
+            "cd":    "https://github.com/Interested-Deving-1896/debian-cd-i386-trixie-forky-sid",
+            "mono":  "https://github.com/Interested-Deving-1896/debian-forky-i386"
+          }
+        },
+        "sid": {
+          "role": "unstable",
+          "repos": {
+            "linux": "https://github.com/Interested-Deving-1896/debian-linux-i386-sid",
+            "cd":    "https://github.com/Interested-Deving-1896/debian-cd-i386-sid",
+            "mono":  "https://github.com/Interested-Deving-1896/debian-sid-i386"
+          }
+        }
+      },
+      "family_repos": {
+        "linux":  "https://github.com/Interested-Deving-1896/debian-linux-i386-trixie-forky-sid",
+        "cd":     "https://github.com/Interested-Deving-1896/debian-cd-i386-trixie-forky-sid",
+        "full":   "https://github.com/Interested-Deving-1896/debian-i386-trixie-forky-sid"
+      }
+    },
+    "devuan": {
+      "upstream_kernel": "https://git.devuan.org/devuan/linux",
+      "upstream_cd": "https://git.devuan.org/devuan-packages/debian-cd",
+      "releases": {
+        "daedalus": {
+          "role": "stable",
+          "devuan_version": "5",
+          "debian_base": "bookworm",
+          "repos": {
+            "linux": "https://github.com/Interested-Deving-1896/devuan-linux-i386-daedalus",
+            "cd":    "https://github.com/Interested-Deving-1896/devuan-cd-i386-daedalus",
+            "mono":  "https://github.com/Interested-Deving-1896/devuan-daedalus-i386"
+          }
+        },
+        "excalibur": {
+          "role": "testing",
+          "devuan_version": "6",
+          "debian_base": "trixie",
+          "repos": {
+            "linux": "https://github.com/Interested-Deving-1896/devuan-linux-i386-excalibur",
+            "cd":    "https://github.com/Interested-Deving-1896/devuan-cd-i386-excalibur",
+            "mono":  "https://github.com/Interested-Deving-1896/devuan-excalibur-i386"
+          }
+        },
+        "ceres": {
+          "role": "unstable",
+          "debian_base": "sid",
+          "repos": {
+            "linux": "https://github.com/Interested-Deving-1896/devuan-linux-i386-ceres",
+            "cd":    "https://github.com/Interested-Deving-1896/devuan-cd-i386-ceres",
+            "mono":  "https://github.com/Interested-Deving-1896/devuan-ceres-i386"
+          }
+        }
+      },
+      "family_repos": {
+        "linux":  "https://github.com/Interested-Deving-1896/devuan-linux-i386-daedalus-excalibur-ceres",
+        "cd":     "https://github.com/Interested-Deving-1896/devuan-cd-i386-daedalus-excalibur-ceres",
+        "full":   "https://github.com/Interested-Deving-1896/devuan-i386-daedalus-excalibur-ceres"
+      }
+    },
+    "ubuntu": {
+      "upstream_kernel": "https://kernel.ubuntu.com/git/ubuntu/ubuntu-devel.git",
+      "upstream_kernel_launchpad": "https://git.launchpad.net/~ubuntu-kernel/ubuntu/+source/linux",
+      "upstream_cd": "https://git.launchpad.net/~ubuntu-cdimage/ubuntu-cdimage",
+      "releases": {
+        "resolute": {
+          "role": "stable",
+          "version": "26.04",
+          "lts": true,
+          "upstream_kernel": "https://kernel.ubuntu.com/git/ubuntu/ubuntu-resolute.git",
+          "repos": {
+            "linux": "https://github.com/Interested-Deving-1896/ubuntu-linux-i386-resolute",
+            "cd":    "https://github.com/Interested-Deving-1896/ubuntu-cd-i386-resolute",
+            "mono":  "https://github.com/Interested-Deving-1896/ubuntu-resolute-i386"
+          }
+        },
+        "stonking": {
+          "role": "development",
+          "version": "26.10",
+          "upstream_kernel": "https://kernel.ubuntu.com/git/ubuntu/ubuntu-stonking.git",
+          "repos": {
+            "linux": "https://github.com/Interested-Deving-1896/ubuntu-linux-i386-stonking",
+            "cd":    "https://github.com/Interested-Deving-1896/ubuntu-cd-i386-stonking",
+            "mono":  "https://github.com/Interested-Deving-1896/ubuntu-stonking-i386"
+          }
+        },
+        "devel": {
+          "role": "unstable",
+          "note": "Rolling alias — always points to the current in-development Ubuntu release",
+          "upstream_kernel": "https://kernel.ubuntu.com/git/ubuntu/ubuntu-devel.git",
+          "repos": {
+            "linux": "https://github.com/Interested-Deving-1896/ubuntu-linux-i386-devel",
+            "cd":    "https://github.com/Interested-Deving-1896/ubuntu-cd-i386-devel",
+            "mono":  "https://github.com/Interested-Deving-1896/ubuntu-devel-i386"
+          }
+        }
+      },
+      "family_repos": {
+        "linux":  "https://github.com/Interested-Deving-1896/ubuntu-linux-i386-resolute-stonking-devel",
+        "cd":     "https://github.com/Interested-Deving-1896/ubuntu-cd-i386-resolute-stonking-devel",
+        "full":   "https://github.com/Interested-Deving-1896/ubuntu-i386-resolute-stonking-devel"
+      }
+    }
+  }
+}
