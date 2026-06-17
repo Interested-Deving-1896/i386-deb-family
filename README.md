@@ -1,52 +1,75 @@
+[update-readmes]   Mode: rewrite — migrating to template structure...
 # i386-deb-family
 
-Umbrella repo for the Debian-family i386 kernel and CD image port effort — covering Debian, Devuan, and Ubuntu.
+[![Built with Ona](https://ona.com/build-with-ona.svg)](https://app.ona.com/#https://github.com/Interested-Deving-1896/i386-deb-family)
 
-All three distros share the same kernel lineage (Debian's `linux` source package), making a unified reference point practical.
+<!-- AI:start:what-it-does -->
+_Description pending._
+<!-- AI:end:what-it-does -->
 
-## Structure
+## Architecture
 
-**`main` branch** — this branch. Contains the manifest (`manifest.json`) linking all child repos, and shared tooling.
+<!-- AI:start:architecture -->
+_Architecture documentation pending._
+<!-- AI:end:architecture -->
 
-**Per-distro branches** — actual kernel/CD content, one branch per distro+release:
+## Install
 
-| Branch | Distro | Release | Role |
-|--------|--------|---------|------|
-| `debian/trixie` | Debian | Trixie 13 | stable |
-| `debian/forky` | Debian | Forky 14 | testing |
-| `debian/sid` | Debian | Sid | unstable |
-| `devuan/excalibur` | Devuan | Excalibur 6 | stable (Trixie base) |
-| `devuan/forky` | Devuan | Forky* | testing (Forky base) |
-| `devuan/ceres` | Devuan | Ceres | unstable (Sid base) |
-| `ubuntu/resolute` | Ubuntu | Resolute 26.04 LTS | stable |
-| `ubuntu/stonking` | Ubuntu | Stonking 26.10 | development |
-| `ubuntu/devel` | Ubuntu | Devel | rolling alias (Sid equivalent) |
+<!-- Add installation instructions here. This section is yours — the AI will not modify it. -->
 
-## Child Repos
+```bash
+git clone https://github.com/Interested-Deving-1896/i386-deb-family.git
+cd i386-deb-family
+```
 
-See [`manifest.json`](./manifest.json) for the full index of all individual and family repos per distro.
+## Usage
 
-### Debian
-- Kernel family: [debian-linux-i386-trixie-forky-sid](https://github.com/Interested-Deving-1896/debian-linux-i386-trixie-forky-sid)
-- CD family: [debian-cd-i386-trixie-forky-sid](https://github.com/Interested-Deving-1896/debian-cd-i386-trixie-forky-sid)
-- Full family: [debian-i386-trixie-forky-sid](https://github.com/Interested-Deving-1896/debian-i386-trixie-forky-sid)
+<!-- Add usage examples here. This section is yours — the AI will not modify it. -->
 
-### Devuan
-- Kernel family: [devuan-linux-i386-excalibur-forky-ceres](https://github.com/Interested-Deving-1896/devuan-linux-i386-excalibur-forky-ceres)
-- CD family: [devuan-cd-i386-excalibur-forky-ceres](https://github.com/Interested-Deving-1896/devuan-cd-i386-excalibur-forky-ceres)
-- Full family: [devuan-i386-excalibur-forky-ceres](https://github.com/Interested-Deving-1896/devuan-i386-excalibur-forky-ceres)
+## Configuration
 
-> \* `forky` is a placeholder — Devuan has not yet named their Forky-based release. Will be renamed when the official name is announced.
+<!-- Document configuration options here. This section is yours — the AI will not modify it. -->
 
-### Ubuntu
-- Kernel family: [ubuntu-linux-i386-resolute-stonking-devel](https://github.com/Interested-Deving-1896/ubuntu-linux-i386-resolute-stonking-devel)
-- CD family: [ubuntu-cd-i386-resolute-stonking-devel](https://github.com/Interested-Deving-1896/ubuntu-cd-i386-resolute-stonking-devel)
-- Full family: [ubuntu-i386-resolute-stonking-devel](https://github.com/Interested-Deving-1896/ubuntu-i386-resolute-stonking-devel)
+## CI
 
-## Upstream Sources
+<!-- AI:start:ci -->
+_CI documentation pending._
+<!-- AI:end:ci -->
 
-| Distro | Kernel | CD |
-|--------|--------|----|
-| Debian | [salsa.debian.org/kernel-team/linux](https://salsa.debian.org/kernel-team/linux) | [salsa.debian.org/images-team/debian-cd](https://salsa.debian.org/images-team/debian-cd) |
-| Devuan | [git.devuan.org/devuan/linux](https://git.devuan.org/devuan/linux) | [git.devuan.org/devuan-packages/debian-cd](https://git.devuan.org/devuan-packages/debian-cd) |
-| Ubuntu | [kernel.ubuntu.com/git/ubuntu/ubuntu-devel.git](https://kernel.ubuntu.com/git/ubuntu/ubuntu-devel.git) | [git.launchpad.net/~ubuntu-cdimage/ubuntu-cdimage](https://git.launchpad.net/~ubuntu-cdimage/ubuntu-cdimage) |
+## Mirror chain
+
+<!-- AI:start:mirror-chain -->
+This repo is maintained in [`Interested-Deving-1896/i386-deb-family`](https://github.com/Interested-Deving-1896/i386-deb-family) and mirrored through:
+
+```
+Interested-Deving-1896/i386-deb-family  ──►  OpenOS-Project-OSP/i386-deb-family  ──►  OpenOS-Project-Ecosystem-OOC/i386-deb-family
+```
+
+Changes flow downstream automatically via the hourly mirror chain in
+[`fork-sync-all`](https://github.com/Interested-Deving-1896/fork-sync-all).
+Direct commits to OSP or OOC are detected and opened as PRs back to `Interested-Deving-1896`.
+<!-- AI:end:mirror-chain -->
+
+## Contributors
+
+<!-- AI:start:contributors -->
+_Contributors pending._
+<!-- AI:end:contributors -->
+
+## Origins
+
+<!-- AI:start:origins -->
+_Original project — no upstream fork._
+<!-- AI:end:origins -->
+
+## Resources
+
+<!-- AI:start:resources -->
+_No additional resource files found._
+<!-- AI:end:resources -->
+
+## License
+
+<!-- AI:start:license -->
+<!-- License not detected — add a LICENSE file to this repo. -->
+<!-- AI:end:license -->
